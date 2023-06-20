@@ -1,0 +1,1 @@
+The details of the packet are taken from this page with the attached document: [F1-23 UDP Specification](https://answers.ea.com/t5/General-Discussion/F1-23-UDP-Specification/td-p/12632888).
